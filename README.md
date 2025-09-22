@@ -1,4 +1,71 @@
-# zbalde-dataproject
+# 🇫🇷➡️🇬🇧 Projet de Traduction Français-Anglais
+
+## 📋 Description
+Projet de traduction et d'analyse de données avec dictionnaire français-anglais et capacités de traduction utilisant des outils open source.
+
+## 🚀 Fonctionnalités
+- Dictionnaire français-anglais interactif
+- Traduction en temps réel avec Argos Translate
+- Interface en ligne de commande conviviale
+- Système hybride (dictionnaire local + IA)
+
+## 📁 Structure du projet
+```
+zbalde-dataproject/ 
+├── src/                    # Code source principal
+│   ├── translator/         # Module de traduction
+│   ├── dictionary/         # Gestion du dictionnaire
+│   └── utils/             # Utilitaires
+├── data/                  # Données et dictionnaires
+├── tests/                 # Tests unitaires
+├── docs/                  # Documentation
+├── requirements.txt       # Dépendances Python
+└── README.md             # Ce fichier
+```
+
+## 🛠️ Installation
+
+### Prérequis
+- Python 3.8+
+- pip
+
+### Installation des dépendances
+```bash
+pip install -r requirements.txt
+```
+
+## 📊 Usage
+
+### Traducteur interactif
+```bash
+python src/main.py
+```
+
+### API de traduction
+```python
+from src.translator import FrenchEnglishTranslator
+
+translator = FrenchEnglishTranslator()
+result = translator.translate("Bonjour le monde")
+print(result)  # "Hello world"
+```
+
+## 🧪 Tests
+```bash
+python -m pytest tests/
+```
+
+## 📚 Documentation
+Voir le dossier `docs/` pour la documentation complète.
+
+## 🤝 Contribution
+Les contributions sont les bienvenues ! Voir `CONTRIBUTING.md` pour les détails.
+
+## 📄 Licence
+MIT License - voir `LICENSE` pour les détails.
+
+## 👨‍💻 Auteur
+Zainoul Balde
 
 
 

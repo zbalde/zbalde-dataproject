@@ -1,0 +1,40 @@
+{
+  "name": "Dictionnaire français-anglais étendu",
+  "description": "Dictionnaire avec expressions courantes et vocabulaire de base",
+  "version": "1.0",
+  "entries": {
+    "salutations": {
+      "Bonjour": "hello",
+      "Bonsoir": "good evening",
+      "Bonne nuit": "good night",
+      "Salut": "hi",
+      "Au revoir": "goodbye",
+      "À bientôt": "see you soon"
+    },
+    "politesse": {
+      "Merci": "thank you",
+      "De rien": "you're welcome",
+      "S'il vous plaît": "please",
+      "Excusez-moi": "excuse me",
+      "Pardon": "sorry"
+    },
+    "questions": {
+      "Comment": "how",
+      "Quoi": "what",
+      "Où": "where",
+      "Quand": "when",
+      "Pourquoi": "why",
+      "Qui": "who",
+      "Comment allez-vous?": "how are you?",
+      "Ça va?": "how are you?",
+      "Pouvez-vous répéter?": "can you repeat?"
+    },
+    "reponses": {
+      "Oui": "yes",
+      "Non": "no",
+      "Peut-être": "maybe",
+      "Je ne sais pas": "I don't know",
+      "Je ne comprends pas": "I do not understand"
+    }
+  }
+}
